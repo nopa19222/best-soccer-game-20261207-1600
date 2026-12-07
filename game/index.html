@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Emberwick Cup — Crimson Comets vs Azure Falcons</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0c2410;
+    height: 100%;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  #stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+  }
+  canvas {
+    width: min(100vw, 177.78vh);
+    height: min(100vh, 56.25vw);
+    display: block;
+    background: #2f9e44;
+    box-shadow: 0 0 48px rgba(0, 0, 0, 0.55);
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Emberwick Cup soccer game"></canvas>
+</div>
+<noscript><p style="color:#fff;text-align:center">Emberwick Cup needs JavaScript to play.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
